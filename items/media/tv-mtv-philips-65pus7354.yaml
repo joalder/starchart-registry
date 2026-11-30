@@ -2,6 +2,7 @@
 # seed: Philips · 65PUS7354/12 · philips_js
 name: TV MTV (Philips 65PUS7354)
 category: media
+may_be_offline: true
 visible_to:
   - jonas
   - isa

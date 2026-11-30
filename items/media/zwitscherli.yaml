@@ -2,6 +2,7 @@
 # seed: Libratone · LTH · dlna_dmr
 name: Zwitscherli
 category: media
+may_be_offline: true
 visible_to:
   - jonas
   - isa

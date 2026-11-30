@@ -5,7 +5,10 @@
   "description": "One thing we own or run. The file name (without .yaml) is the item id. Only store what the collector cannot discover itself.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["name", "category"],
+  "required": [
+    "name",
+    "category"
+  ],
   "properties": {
     "name": {
       "type": "string",
@@ -14,8 +17,21 @@
     },
     "category": {
       "enum": [
-        "network", "platform", "service", "cloud", "security", "climate", "energy",
-        "lighting", "switching", "sensors", "media", "appliances", "computers", "mobile", "garden"
+        "network",
+        "platform",
+        "service",
+        "cloud",
+        "security",
+        "climate",
+        "energy",
+        "lighting",
+        "switching",
+        "sensors",
+        "media",
+        "appliances",
+        "computers",
+        "mobile",
+        "garden"
       ],
       "description": "Primary grouping in the tile view."
     },
@@ -25,42 +41,95 @@
       "description": "HA area id. Optional: defaults to the area of the matched HA device."
     },
     "status": {
-      "enum": ["active", "planned", "retired"],
+      "enum": [
+        "active",
+        "planned",
+        "retired"
+      ],
       "default": "active"
     },
     "criticality": {
-      "enum": ["high", "medium", "low"],
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ],
       "default": "medium",
       "description": "high = immediate alert, medium = morning digest, low = dashboard only."
     },
     "visible_to": {
       "type": "array",
-      "items": { "enum": ["jonas", "isa"] },
+      "items": {
+        "enum": [
+          "jonas",
+          "isa"
+        ]
+      },
       "uniqueItems": true,
-      "default": ["jonas"]
+      "default": [
+        "jonas"
+      ]
     },
     "maintenance": {
       "type": "boolean",
       "default": false,
       "description": "Suppress all alerts for this item while working on it."
     },
+    "may_be_offline": {
+      "type": "boolean",
+      "default": false,
+      "description": "Device is regularly switched off (TV, PC, phone). Offline is reported as ok/idle instead of down."
+    },
     "match": {
       "type": "object",
       "additionalProperties": false,
       "description": "How the collector links live data to this item. Any subset; all matches are merged.",
       "properties": {
-        "ha_device": { "type": "array", "items": { "type": "string", "pattern": "^[0-9a-f]{32}$" }, "uniqueItems": true },
-        "ha_integration": { "type": "array", "items": { "type": "string" }, "uniqueItems": true, "description": "Config-entry domains, for services/cloud items without a device." },
-        "mac": { "type": "array", "items": { "type": "string", "pattern": "^([0-9a-f]{2}:){5}[0-9a-f]{2}$" }, "uniqueItems": true },
-        "zigbee_ieee": { "type": "string", "pattern": "^0x[0-9a-f]{16}$" },
-        "hostname": { "type": "string" },
+        "ha_device": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{32}$"
+          },
+          "uniqueItems": true
+        },
+        "ha_integration": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true,
+          "description": "Config-entry domains, for services/cloud items without a device."
+        },
+        "mac": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^([0-9a-f]{2}:){5}[0-9a-f]{2}$"
+          },
+          "uniqueItems": true
+        },
+        "zigbee_ieee": {
+          "type": "string",
+          "pattern": "^0x[0-9a-f]{16}$"
+        },
+        "hostname": {
+          "type": "string"
+        },
         "k8s": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["namespace"],
+          "required": [
+            "namespace"
+          ],
           "properties": {
-            "namespace": { "type": "string" },
-            "app": { "type": "string", "description": "ArgoCD Application name." }
+            "namespace": {
+              "type": "string"
+            },
+            "app": {
+              "type": "string",
+              "description": "ArgoCD Application name."
+            }
           }
         }
       }
@@ -69,22 +138,51 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "ui": { "type": "string", "format": "uri" },
-        "app": { "type": "string", "description": "Mobile app name or deep link." },
-        "manual": { "type": "string", "format": "uri" },
-        "login": { "type": "string", "description": "Pointer to the password manager entry. Never a secret." },
-        "docs": { "type": "string", "description": "Repo-relative path or URL to longer docs." }
+        "ui": {
+          "type": "string",
+          "format": "uri"
+        },
+        "app": {
+          "type": "string",
+          "description": "Mobile app name or deep link."
+        },
+        "manual": {
+          "type": "string",
+          "format": "uri"
+        },
+        "login": {
+          "type": "string",
+          "description": "Pointer to the password manager entry. Never a secret."
+        },
+        "docs": {
+          "type": "string",
+          "description": "Repo-relative path or URL to longer docs."
+        }
       }
     },
     "purchase": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "date": { "type": "string", "format": "date" },
-        "vendor": { "type": "string" },
-        "price_chf": { "type": "number", "minimum": 0 },
-        "warranty_until": { "type": "string", "format": "date" },
-        "receipt": { "type": "string", "description": "e.g. Paperless document link." }
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "vendor": {
+          "type": "string"
+        },
+        "price_chf": {
+          "type": "number",
+          "minimum": 0
+        },
+        "warranty_until": {
+          "type": "string",
+          "format": "date"
+        },
+        "receipt": {
+          "type": "string",
+          "description": "e.g. Paperless document link."
+        }
       }
     },
     "relations": {
@@ -93,16 +191,34 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["type", "target"],
+        "required": [
+          "type",
+          "target"
+        ],
         "properties": {
           "type": {
             "enum": [
-              "depends_on", "powered_by", "connected_via", "bridged_by", "runs_on",
-              "secured_by", "needs_cloud", "proxies_to", "integrated_by", "backed_up_by", "controls"
+              "depends_on",
+              "powered_by",
+              "connected_via",
+              "bridged_by",
+              "runs_on",
+              "secured_by",
+              "needs_cloud",
+              "proxies_to",
+              "integrated_by",
+              "backed_up_by",
+              "controls"
             ]
           },
-          "target": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Item id." },
-          "note": { "type": "string" }
+          "target": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$",
+            "description": "Item id."
+          },
+          "note": {
+            "type": "string"
+          }
         }
       }
     },
@@ -111,45 +227,100 @@
       "description": "Extra health checks beyond what the collector derives automatically.",
       "items": {
         "type": "object",
-        "required": ["type"],
+        "required": [
+          "type"
+        ],
         "oneOf": [
           {
             "properties": {
-              "type": { "const": "http" },
-              "url": { "type": "string", "format": "uri" },
-              "expect_status": { "type": "integer", "default": 200 },
-              "cert_expiry_days": { "type": "integer", "minimum": 1 }
+              "type": {
+                "const": "http"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "expect_status": {
+                "type": "integer",
+                "default": 200
+              },
+              "cert_expiry_days": {
+                "type": "integer",
+                "minimum": 1
+              }
             },
-            "required": ["type", "url"],
+            "required": [
+              "type",
+              "url"
+            ],
             "additionalProperties": false
           },
           {
             "properties": {
-              "type": { "const": "tcp" },
-              "host": { "type": "string" },
-              "port": { "type": "integer", "minimum": 1, "maximum": 65535 }
+              "type": {
+                "const": "tcp"
+              },
+              "host": {
+                "type": "string"
+              },
+              "port": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 65535
+              }
             },
-            "required": ["type", "host", "port"],
+            "required": [
+              "type",
+              "host",
+              "port"
+            ],
             "additionalProperties": false
           },
           {
             "properties": {
-              "type": { "const": "ping" },
-              "host": { "type": "string" }
+              "type": {
+                "const": "ping"
+              },
+              "host": {
+                "type": "string"
+              }
             },
-            "required": ["type", "host"],
+            "required": [
+              "type",
+              "host"
+            ],
             "additionalProperties": false
           },
           {
             "properties": {
-              "type": { "const": "ha_entity" },
-              "entity_id": { "type": "string", "pattern": "^[a-z_]+\\.[a-z0-9_]+$" },
-              "ok_states": { "type": "array", "items": { "type": "string" } },
-              "below": { "type": "number" },
-              "above": { "type": "number" },
-              "max_age_hours": { "type": "number", "description": "Value must have changed within this time." }
+              "type": {
+                "const": "ha_entity"
+              },
+              "entity_id": {
+                "type": "string",
+                "pattern": "^[a-z_]+\\.[a-z0-9_]+$"
+              },
+              "ok_states": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "below": {
+                "type": "number"
+              },
+              "above": {
+                "type": "number"
+              },
+              "max_age_hours": {
+                "type": "number",
+                "description": "Value must have changed within this time."
+              }
             },
-            "required": ["type", "entity_id"],
+            "required": [
+              "type",
+              "entity_id"
+            ],
             "additionalProperties": false
           }
         ]

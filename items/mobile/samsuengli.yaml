@@ -2,6 +2,7 @@
 # seed: samsung · SM-S911B · mobile_app
 name: Samsüngli
 category: mobile
+may_be_offline: true
 criticality: low
 match:
   ha_device:

@@ -2,6 +2,7 @@
 # seed: Google · Pixel 9 Pro · mobile_app
 name: Pixel 9 Pro
 category: mobile
+may_be_offline: true
 criticality: low
 match:
   ha_device:

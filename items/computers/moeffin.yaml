@@ -2,6 +2,7 @@
 # seed: HASS.Agent Team · Microsoft Windows NT 10.0.26300.0 · mqtt
 name: MOEFFIN
 category: computers
+may_be_offline: true
 criticality: low
 match:
   ha_device:
