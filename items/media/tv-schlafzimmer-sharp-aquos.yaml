@@ -2,6 +2,7 @@
 # seed: SHARP · AQUOS-TVE21F · cast
 name: TV Schlafzimmer (Sharp Aquos)
 category: media
+may_be_offline: true
 visible_to:
   - jonas
   - isa

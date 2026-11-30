@@ -2,4 +2,4 @@
 name: Piper (TTS)
 category: platform
 criticality: low
-notes: Exists both as HA add-on and as k8s app `wyoming-piper` - decide which one is live.
+notes: 'Possibly available twice: HA add-on and k8s app `wyoming-piper`. Check which one the Assist pipeline uses.'

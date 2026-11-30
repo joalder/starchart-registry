@@ -2,6 +2,7 @@
 # seed: Google · Pixel 10 Pro · mobile_app
 name: 10 Isa-Pixel
 category: mobile
+may_be_offline: true
 criticality: low
 match:
   ha_device:
