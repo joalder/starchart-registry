@@ -1,13 +1,11 @@
 # yaml-language-server: $schema=../../schema/item.schema.json
 name: Music Assistant
 category: media
-visible_to:
-  - jonas
-  - isa
+criticality: low
 match:
   ha_integration:
     - music_assistant
 links:
   ui: https://music.spacepanda.ch
-notes: Exists both as HA add-on and as k8s deployment (`home-assistant/templates/music-assistant.yaml`) - decide
-  which one is live.
+notes: HA add-on; the k8s side (`homelab/home-assistant/templates/music-assistant.yaml`) is only an ingress. Barely
+  used - candidate for decommissioning (add-on, ingress, HA integration and its ~28 player devices).

@@ -2,4 +2,5 @@
 name: Whisper (STT)
 category: platform
 criticality: low
-notes: Exists both as HA add-on and as k8s app `wyoming-faster-whisper` - decide which one is live.
+notes: 'Possibly available twice: HA add-on and k8s app `wyoming-faster-whisper`. Check which one the Assist pipeline
+  uses.'
