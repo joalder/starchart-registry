@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: ArgoCD
+category: service
+criticality: high
+match:
+  k8s:
+    namespace: argocd
+    app: argocd
+links:
+  ui: https://argocd.spacepanda.ch
+checks:
+  - type: http
+    url: https://argocd.spacepanda.ch
+    cert_expiry_days: 14

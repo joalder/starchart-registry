@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: Home Assistant Core
+category: platform
+criticality: high
+match:
+  ha_integration:
+    - hassio
+links:
+  ui: https://automation.spacepanda.ch
+checks:
+  - type: http
+    url: https://automation.spacepanda.ch
+    cert_expiry_days: 14
+relations:
+  - type: runs_on
+    target: home-assistant-yellow
+  - type: proxies_to
+    target: home-assistant-yellow
+    note: automation.spacepanda.ch via Traefik + static Endpoints 192.168.1.240

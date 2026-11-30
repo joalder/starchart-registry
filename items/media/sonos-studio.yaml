@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Sonos · Era 100 · sonos
+name: Sonos Studio
+category: media
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 653fcd713736ed3575c931c7f62010f9
+    - 9756d4929599721205322722e231ab23
+  mac:
+    - 74:ca:60:ce:c1:08

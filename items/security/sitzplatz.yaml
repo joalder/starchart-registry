@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Reolink · Argus 3 Ultra · reolink
+name: Sitzplatz
+category: security
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 1e24de7567bcf4080fba10bcd1162712
+    - 74e0def3960bced81de19e8e8caee2ae
+  mac:
+    - 18:2c:65:df:6c:cf

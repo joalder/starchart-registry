@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: samsung · SM-S911B · mobile_app
+name: Samsüngli
+category: mobile
+criticality: low
+match:
+  ha_device:
+    - 23a9a07da821c19a31a13f5b7bb10073

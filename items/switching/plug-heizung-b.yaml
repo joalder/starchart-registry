@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: A. Steffen AG · Zwischenstecker ArtNr 60 00056 · matter
+name: Plug Heizung B
+category: switching
+match:
+  ha_device:
+    - 7a98566661e95f7abce7dbef7184eb34

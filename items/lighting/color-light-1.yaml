@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: IKEA of Sweden · Color light · hue
+name: Color light 1
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 5fe3926f52160957a8e54bcdd2a0eb39

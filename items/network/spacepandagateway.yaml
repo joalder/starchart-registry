@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Ubiquiti Networks · UDMPRO · unifi
+name: SpacePandaGateway
+category: network
+criticality: high
+match:
+  ha_device:
+    - 3217861f83e0da4e3c7f5b8290be6879
+  mac:
+    - d8:b3:70:42:a3:5b

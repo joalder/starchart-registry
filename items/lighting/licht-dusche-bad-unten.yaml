@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Sunricher · 50W Zigbee CCT LED driver (constant current) · mqtt
+name: Licht Dusche Bad Unten
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 440131886ac52f443198d7b78d5ef659

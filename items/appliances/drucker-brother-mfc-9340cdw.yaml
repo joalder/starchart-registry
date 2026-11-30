@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Brother · MFC-9340CDW · ipp
+name: Drucker Brother MFC-9340CDW
+category: appliances
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 563e2ca47615c9104e2960d3ae5d9115
+    - 7c81652efa8de29a5a268f9a382df8b2
+    - e155b23f40859418ee3e687d074a498d
+  mac:
+    - 14:2d:27:63:cb:53

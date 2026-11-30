@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue color spot · hue
+name: Esstisch 3 Abe
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 7855c96749a7f9c5d96c4f8af789d79b

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue wall switch module · hue
+name: Schalter Gaming
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - c4cfa2233c3eb8927c9b9bb7baea5e35

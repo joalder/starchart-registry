@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee PIR sensor · mqtt
+name: Bewegi Vorratsraum
+category: sensors
+match:
+  ha_device:
+    - a75dfca79c6b1b5e61c92ef20b84c3aa

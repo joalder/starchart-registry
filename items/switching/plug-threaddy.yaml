@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: China Athom Technology · Athom Plug V2 · esphome
+name: Plug Threaddy
+category: switching
+match:
+  ha_device:
+    - fd7af9e52bee3e69948aee65dc60f5df
+  mac:
+    - 4c:eb:d6:8f:82:87

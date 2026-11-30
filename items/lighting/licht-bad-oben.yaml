@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee smart switch (no neutral) · mqtt
+name: Licht Bad Oben
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - c621f2f3f3ec950c30e9b6000ea689cc

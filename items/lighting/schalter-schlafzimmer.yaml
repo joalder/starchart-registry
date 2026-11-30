@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: PhilipsFoH · Works with Hue Switch · hue
+name: Schalter Schlafzimmer
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 076d038f26c35bbc791503938471371e

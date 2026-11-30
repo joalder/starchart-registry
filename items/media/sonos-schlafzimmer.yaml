@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Sonos · One · sonos
+name: Sonos Schlafzimmer
+category: media
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 6ad0d383109eafadb4af44051c7a4303
+    - f12934764f7c64cdb0f7ae782beacd32
+  mac:
+    - 48:a6:b8:d9:4e:76

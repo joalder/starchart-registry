@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: China Athom Technology · Athom Plug V2 · esphome
+name: Plug Pool Umwälz
+category: switching
+match:
+  ha_device:
+    - 31977e2525913ca3fd097d35919053a2
+  mac:
+    - 78:42:1c:f2:70:4f

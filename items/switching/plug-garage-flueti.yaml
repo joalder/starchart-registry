@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: China Athom Technology · Athom Plug V2 · esphome
+name: Plug Garage Flueti
+category: switching
+match:
+  ha_device:
+    - 5506ae4ec8db0d10ecee39b8554915a0
+    - a52a28c5de1888ef89df3a43d85ea3e5
+  mac:
+    - 8c:ce:4e:57:62:db

@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: China Athom Technology · Athom Plug V2 · esphome
+name: Plug Pool Heizung
+category: switching
+match:
+  ha_device:
+    - ebd460c0348571cd01f2813da45a4474
+  mac:
+    - 78:42:1c:f2:6f:26

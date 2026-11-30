@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Sonos · Five · sonos
+name: Sonos Gaming
+category: media
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 06d17ee5c1b7e0ecf703424a921b0622
+    - aeb56671eca959206d65829587943ae3
+  mac:
+    - c4:38:75:f2:34:fa

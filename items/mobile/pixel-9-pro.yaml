@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Google · Pixel 9 Pro · mobile_app
+name: Pixel 9 Pro
+category: mobile
+criticality: low
+match:
+  ha_device:
+    - 105f75ae8985ab4c9a1e356516f8bbaf
+    - adef0b66c8d6ef6e3c4cce1739af244e
+  mac:
+    - c0:1c:6a:a8:75:2e

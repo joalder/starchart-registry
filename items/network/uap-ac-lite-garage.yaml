@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Ubiquiti Networks · U7LT · unifi
+name: UAP-AC-Lite (Garage)
+category: network
+criticality: medium
+match:
+  ha_device:
+    - d84b47b9f3894bf4cfa60480a17b9070
+  mac:
+    - e0:63:da:06:6c:25

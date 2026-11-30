@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: WLED · FOSS · wled
+name: WLED Controller Gaming
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 0454faf80c7b13e547deed3f2399176a
+    - 355a711107f29014e120a871a73c5137
+  mac:
+    - d4:e9:f4:f6:f2:28

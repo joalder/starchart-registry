@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: Traefik (Ingress)
+category: service
+criticality: high
+match:
+  k8s:
+    namespace: kube-system
+    app: traefik-config

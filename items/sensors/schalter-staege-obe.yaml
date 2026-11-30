@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee smart switch · mqtt
+name: Schalter Stäge Obe
+category: sensors
+match:
+  ha_device:
+    - b178ffbd354e25a208a66063956af923

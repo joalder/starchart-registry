@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: TeslaMate
+category: service
+criticality: low
+match:
+  k8s:
+    namespace: teslamate
+    app: teslamate
+links:
+  ui: https://teslamate.spacepanda.ch
+checks:
+  - type: http
+    url: https://teslamate.spacepanda.ch

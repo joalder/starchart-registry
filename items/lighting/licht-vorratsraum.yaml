@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee smart switch (no neutral) · mqtt
+name: Licht Vorratsraum
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 120cd99ee5dd875384d0543d85f524f6

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: HA Backup (S3)
+category: cloud
+match:
+  ha_integration:
+    - s3_compatible
+checks:
+  - type: ha_entity
+    entity_id: sensor.backup_last_successful_automatic_backup
+    max_age_hours: 36

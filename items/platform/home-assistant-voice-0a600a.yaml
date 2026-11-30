@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Nabu Casa · Home Assistant Voice PE · esphome
+name: Home Assistant Voice 0a600a
+category: platform
+criticality: high
+match:
+  ha_device:
+    - 53aebaa6e1983213cfc1cb8778f7b6bb
+  mac:
+    - 20:f8:3b:0a:60:0a

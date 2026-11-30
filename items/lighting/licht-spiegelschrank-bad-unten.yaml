@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee smart switch · mqtt
+name: Licht Spiegelschrank Bad Unten
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 66d6742e12378be4e64194ead6006e7f

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Reolink · Reolink Chime · reolink
+name: Reolink Chime
+category: security
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 79772bd9fb034e448979cce8f734ea82

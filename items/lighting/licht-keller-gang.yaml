@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee smart switch · mqtt
+name: Licht Keller Gang
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - aef904e0fa7842d523d248ba661ae394

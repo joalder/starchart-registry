@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: Ondilo Cloud
+category: cloud
+match:
+  ha_integration:
+    - ondilo_ico

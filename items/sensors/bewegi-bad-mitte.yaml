@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee PIR sensor · mqtt
+name: Bewegi Bad (Mitte)
+category: sensors
+match:
+  ha_device:
+    - e965f465a006a8d5d6b4326f1d46d30b

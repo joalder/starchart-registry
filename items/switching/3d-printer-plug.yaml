@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: China Athom Technology · Athom Plug V2 · esphome
+name: 3D Printer Plug
+category: switching
+match:
+  ha_device:
+    - cc5384e974c92d5f9a3cd2157507f8ad
+  mac:
+    - 8c:ce:4e:57:61:70

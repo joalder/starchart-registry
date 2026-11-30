@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Samsung Electronics · DA_WM_TP1_21_COMMON · smartthings
+name: Tömbler
+category: appliances
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 220784f4ed7e1f371d3f2133fe67015b

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Netatmo · Netatmo Weather Station · homekit_controller
+name: Weather Station
+category: sensors
+match:
+  ha_device:
+    - fbeda4851dd918dba38e47bcb82dbee2

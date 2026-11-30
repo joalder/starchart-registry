@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: k8up (Backups)
+category: service
+criticality: medium
+match:
+  k8s:
+    namespace: k8up
+    app: k8up

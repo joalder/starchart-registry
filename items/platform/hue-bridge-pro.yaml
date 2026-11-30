@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue Bridge · hue
+name: Hue Bridge Pro
+category: platform
+criticality: high
+match:
+  ha_device:
+    - 944cd1893597ccefb28ab386075e15c3
+    - fb38a82ef036ea7bbf5202f0ceb02782
+  mac:
+    - c4:29:96:b8:00:d7
+    - c4:29:96:c8:00:d7

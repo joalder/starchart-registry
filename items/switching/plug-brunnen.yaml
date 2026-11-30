@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: A. Steffen AG · Zwischenstecker ArtNr 60 00056 · matter
+name: Plug Brunnen
+category: switching
+match:
+  ha_device:
+    - ebd18331ba07488dd01010cfcd4d8e39

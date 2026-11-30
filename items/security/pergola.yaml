@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Reolink · Reolink Duo 3 WiFi · reolink
+name: Pergola
+category: security
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 3f108c8ba25e70552b64c0bcad460460
+  mac:
+    - 28:7b:11:90:b0:c0

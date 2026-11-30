@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Ubiquiti Networks · U7PRO · unifi
+name: U7 Pro (Gaming)
+category: network
+criticality: medium
+match:
+  ha_device:
+    - 8e191c790750eba5c52367935ffe41ab
+  mac:
+    - 84:78:48:e2:71:d8

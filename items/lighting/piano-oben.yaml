@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue color spot · hue
+name: Piano oben
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 0a3f9f5611e8113a22e3e4f6e11ec76c

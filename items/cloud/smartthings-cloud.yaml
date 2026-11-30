@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: Samsung SmartThings
+category: cloud
+match:
+  ha_integration:
+    - smartthings

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee smart switch (no neutral) · mqtt
+name: Switch Borky
+category: sensors
+match:
+  ha_device:
+    - eb8974aa5f8d75cb04d6184c8c7722a9

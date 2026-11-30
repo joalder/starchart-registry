@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue Resonate outdoor wall · hue
+name: Hue Resonate Schiebetür
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 1fe616d43d04ed7144a04a16340b94f5

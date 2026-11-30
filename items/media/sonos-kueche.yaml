@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Sonos · One · sonos
+name: Sonos Küche
+category: media
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 58cabf6c3002d681e37f6b372bf9e07b
+    - ca05e8d5b60b0888f03c9f9abfe75c8e
+  mac:
+    - 48:a6:b8:d9:4d:4e

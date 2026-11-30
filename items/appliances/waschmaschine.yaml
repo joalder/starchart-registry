@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Miele · Washing machine · miele
+name: Waschmaschine
+category: appliances
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - a1613cd415dcf44871a0d821a4595e04

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: MQTT Broker (Mosquitto)
+category: platform
+criticality: high
+match:
+  k8s:
+    namespace: home-assistant
+    app: home-assistant
+  ha_integration:
+    - mqtt
+checks:
+  - type: tcp
+    host: 192.168.1.200
+    port: 1883
+relations:
+  - type: runs_on
+    target: k3s-node
+notes: NodePort service in the `home-assistant` chart. HA's MQTT config entry is titled `10.42.0.5` (k3s pod CIDR)
+  - verify HA is not pinned to a pod IP.

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue smart plug · hue
+name: Plug - Muggestink
+category: switching
+match:
+  ha_device:
+    - 70b9e1baadadede033b41823190841bb

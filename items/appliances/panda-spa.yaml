@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Ondilo · ICO · ondilo_ico
+name: Panda Spa
+category: appliances
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 181aedda6de926123b5c1af700ffbd85

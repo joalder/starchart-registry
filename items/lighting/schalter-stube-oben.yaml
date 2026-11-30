@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue wall switch module · hue
+name: Schalter Stube Oben
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 57df4143cd5852ade5360cea3cf7651a

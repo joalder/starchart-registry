@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue gradient lightstrip · hue
+name: Striptease
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 2fe8292e0bec838629ef4bc2f7f5452b

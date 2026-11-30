@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Somfy · awning · homekit_controller
+name: Storen Terrasse
+category: switching
+match:
+  ha_device:
+    - 341cddbf18f3df60de6c79ec4b7498e3

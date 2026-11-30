@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: HASS.Agent Team · Microsoft Windows NT 10.0.26300.0 · mqtt
+name: MOEFFIN
+category: computers
+criticality: low
+match:
+  ha_device:
+    - 4e131adb955b23250528dee7938777ce
+    - 6ba108d5e28e9ba97a6b5897a65a9670
+    - af8b014ae24b5f94e5319ee56a7fdd4c
+  mac:
+    - fc:34:97:3d:4c:98

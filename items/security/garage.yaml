@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Reolink · Argus 3 Ultra · reolink
+name: Garage
+category: security
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 8d976bae3f81df9e0488800c0f35b8c7
+    - ae2d01b3f4c274deee161a7ba6f50e9f
+  mac:
+    - 18:2c:65:df:74:f3

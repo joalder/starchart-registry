@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee PIR sensor · mqtt
+name: Bewegi Küche
+category: sensors
+match:
+  ha_device:
+    - 891a2a9de1aa74af7fb07487db0039de

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Philips · Hue motion outdoor sensor · mqtt
+name: Bewegi Tür
+category: sensors
+match:
+  ha_device:
+    - 88a135759479cccf2ac8e9ed6499d590

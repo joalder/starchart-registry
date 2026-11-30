@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Ubiquiti Networks · UAPA693 · unifi
+name: U7 Lite (Gästezimmer)
+category: network
+criticality: medium
+match:
+  ha_device:
+    - 8284e65b9d8292dce29206db2107762f
+  mac:
+    - 1c:0b:8b:f2:c9:66

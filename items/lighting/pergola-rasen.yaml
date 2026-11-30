@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue outdoor spot · hue
+name: Pergola Rasen
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - f2e4a4b5aab4a9d8db687673e0ca69d1

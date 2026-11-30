@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Sonos · Era 300 · sonos
+name: Sonos Esszimmer
+category: media
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 7a0d242215f99fee269492daaa03791f
+    - c6e6be1bf04e5a59e6343e785ec0dec5
+  mac:
+    - 74:ca:60:b5:3d:2a

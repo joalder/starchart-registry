@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: WiZ · SHTWC · wiz
+name: Esstisch 3
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 2df25e4262200621301021948e0f4664
+  mac:
+    - 44:4f:8e:dc:c0:3c

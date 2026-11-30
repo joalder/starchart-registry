@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Tuya · Zigbee RGB+CCT light · mqtt
+name: Licht Strip Schlafzimmer Oben
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 9c9adf4151f2297f89d534bd15c697a6

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: Electricity Maps
+category: cloud
+criticality: low
+match:
+  ha_integration:
+    - co2signal

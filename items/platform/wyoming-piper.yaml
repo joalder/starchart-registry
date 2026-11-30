@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: Piper (TTS)
+category: platform
+criticality: low
+notes: Exists both as HA add-on and as k8s app `wyoming-piper` - decide which one is live.

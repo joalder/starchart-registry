@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Shelly · Weather station · mqtt
+name: Wetterstation
+category: garden
+match:
+  ha_device:
+    - 456e278cd6651dbd05d3317c4e196867

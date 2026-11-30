@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue color spot · hue
+name: Lonely Egge
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 27cb2801698a688440379eb09e20eb35

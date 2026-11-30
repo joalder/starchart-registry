@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: switchbot · WoHand · switchbot
+name: Bot Headlamp
+category: appliances
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - bf0784be091685c235fb041536141c67
+  mac:
+    - e7:76:02:46:58:5e

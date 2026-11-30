@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: Paperless
+category: service
+visible_to:
+  - jonas
+  - isa
+match:
+  k8s:
+    namespace: paperless
+    app: paperless
+links:
+  ui: https://paperless.spacepanda.ch
+checks:
+  - type: http
+    url: https://paperless.spacepanda.ch
+    cert_expiry_days: 14

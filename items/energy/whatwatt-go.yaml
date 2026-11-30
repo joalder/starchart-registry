@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: whatwatt · Go · mqtt
+name: whatwatt Go
+category: energy
+match:
+  ha_device:
+    - 5032e9d4d6cf1f1791b739c1d7d0e0e8

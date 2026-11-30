@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Espressif · esp32 · esphome
+name: Bluetooth Proxy c079a4
+category: platform
+criticality: high
+match:
+  ha_device:
+    - 52132841863c3f7c8665a0fbcbd7ebe2
+    - 6b157f0b26357ee233e552818efb5b3f
+  mac:
+    - f8:b3:b7:c0:79:a4

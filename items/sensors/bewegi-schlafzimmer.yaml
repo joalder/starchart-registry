@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee PIR sensor · mqtt
+name: Bewegi Schlafzimmer
+category: sensors
+match:
+  ha_device:
+    - 678598bc2bc0c26f0aaa65715168957e

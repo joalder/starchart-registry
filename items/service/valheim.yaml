@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: Valheim Server
+category: service
+criticality: low
+match:
+  k8s:
+    namespace: valheim
+    app: valheim

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Libratone · LTH · dlna_dmr
+name: Zwitscherli
+category: media
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 40fef1524c6feed377facb4db506cdb9
+  mac:
+    - c4:67:b5:32:38:00

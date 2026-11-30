@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue Lily outdoor spotlight · hue
+name: Chriesi Links
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 02c34c72dab6e8731854e2f1c05d29de

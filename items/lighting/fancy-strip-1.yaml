@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: _TZB210_tmi0rihb · Extended color light · hue
+name: Fancy Strip 1
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - de18ca35db18349f99eee004ba4ae076

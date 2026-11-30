@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Aqara · Door and window sensor T1 · mqtt
+name: Sensor Tür Eingang
+category: sensors
+match:
+  ha_device:
+    - cca332600ef84997febfe3967e8b9a12

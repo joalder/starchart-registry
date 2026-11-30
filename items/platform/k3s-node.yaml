@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: k3s Node (nuedeli)
+category: platform
+area: gaming
+criticality: high
+match:
+  mac:
+    - 48:21:0b:6e:d5:6e
+  hostname: nuedeli
+notes: Single-node k3s cluster, provisioned via `homelab/nodes/k3s.ansible.yaml`. Hosts all ArgoCD apps, the Zigbee
+  coordinator dongle and Mosquitto.

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue lightstrip outdoor · hue
+name: Pool Strip
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 225997bb42a5b3137eb2b466e13f7cb9

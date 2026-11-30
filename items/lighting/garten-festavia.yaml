@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Festavia bulb string light · hue
+name: Garten Festavia
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - c2f3475e63e52335e276bafd86f45f94

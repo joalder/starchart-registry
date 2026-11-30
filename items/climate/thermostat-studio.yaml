@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Aqara · Radiator thermostat W600 · mqtt
+name: Thermostat Studio
+category: climate
+match:
+  ha_device:
+    - fad605f925d5c83c3078c92efd2955c7

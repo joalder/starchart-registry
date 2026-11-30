@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Shelly · 1 Mini Gen 4 · mqtt
+name: Schalter Licht Bad Unten
+category: sensors
+match:
+  ha_device:
+    - 7ce4f52bfa6a21808f125f05182fcdff

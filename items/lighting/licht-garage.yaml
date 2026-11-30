@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee smart switch · mqtt
+name: Licht Garage
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 845af66d8ab88de20cba10ef2f61c35a

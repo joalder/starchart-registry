@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Third Reality · Water sensor · mqtt
+name: Wasser Sensor Pool Mechanik (A)
+category: security
+criticality: high
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - aae3af34e4bc344e186f1289d52abe19

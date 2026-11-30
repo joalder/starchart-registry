@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue Lily outdoor spotlight · hue
+name: Kompost
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 744c1ca52b87ed90323cf75191a07bab

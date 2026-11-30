@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Netatmo · Outdoor Module · homekit_controller
+name: Outdoor Module
+category: sensors
+match:
+  ha_device:
+    - 59ebf842766b4cfc2f4de9a022fe5b1c

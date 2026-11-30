@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Reolink · Hub 1 · reolink
+name: Hub
+category: platform
+criticality: high
+match:
+  ha_device:
+    - 0dfc9ca07874d905bd94eae70622dc4b
+    - a0367f9b003aba689dceea41707e59e1
+  mac:
+    - ec:71:db:13:5b:9d

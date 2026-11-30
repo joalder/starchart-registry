@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue dimmer switch · hue
+name: Hue dimmer switch 3
+category: sensors
+match:
+  ha_device:
+    - f1bd4193a5075539967729bc1716d56c

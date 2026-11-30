@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Aqara · Presence sensor FP300 · mqtt
+name: Presence MTV
+category: sensors
+match:
+  ha_device:
+    - 104a1aa5d0578aaca7764981e02ac2ac

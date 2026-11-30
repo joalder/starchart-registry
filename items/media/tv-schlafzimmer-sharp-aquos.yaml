@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SHARP · AQUOS-TVE21F · cast
+name: TV Schlafzimmer (Sharp Aquos)
+category: media
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 3d80ffdcb4e8113b022b95b96ecfa90c
+    - 4f5c88bc47c2350711523a2e56547868
+  mac:
+    - 18:84:c1:b1:9e:ae

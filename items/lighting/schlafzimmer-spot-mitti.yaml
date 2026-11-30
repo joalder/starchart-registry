@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue Essential spot · hue
+name: Schlafzimmer Spot Mitti
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 852a7c8b847d9233f7928b071d8eb94c

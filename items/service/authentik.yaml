@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: Authentik (SSO)
+category: service
+criticality: high
+match:
+  k8s:
+    namespace: authentik
+    app: authentik
+  ha_integration:
+    - openid
+links:
+  ui: https://auth.spacepanda.ch
+checks:
+  - type: http
+    url: https://auth.spacepanda.ch/-/health/live/
+    cert_expiry_days: 14

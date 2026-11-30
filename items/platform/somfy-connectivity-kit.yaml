@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Somfy · Connectivity kit · homekit_controller
+name: Somfy Connectivity kit
+category: platform
+criticality: high
+match:
+  ha_device:
+    - 0f2db2584349af5121708b645bb918e3

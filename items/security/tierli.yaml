@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Reolink · CX410W · reolink
+name: Tierli
+category: security
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 403956fed31bbc9b7960374c546e9102
+    - 64d2ddfd178aa7dcb1ae199baf838569
+  mac:
+    - 4c:6b:b8:9e:9a:51

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Miele · Dishwasher · miele
+name: Geschirrspüler
+category: appliances
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 9f8b4a81f13291694f43beb96f21a5f6

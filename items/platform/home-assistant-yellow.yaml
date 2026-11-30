@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Nabu Casa · Home Assistant Yellow · homeassistant_yellow
+name: Home Assistant Yellow
+category: platform
+criticality: high
+match:
+  ha_device:
+    - 116074b8a3a477c7c12e6ae22aec463d
+    - 1a9e75aec6604a00781a0e4eae7dd28a
+  mac:
+    - 88:a2:9e:41:c7:0e
+notes: HAOS on CM4. IoT VLAN sub-interface via `ha network vlan` - re-check after every major HAOS upgrade (config
+  has been lost before).

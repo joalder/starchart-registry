@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue color spot · hue
+name: Licht Decke 2 Gaming
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 7f228c814eb9ade93328491e65c532c1

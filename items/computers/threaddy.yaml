@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: HASS.Agent Team · Microsoft Windows NT 10.0.26300.0 · hass_agent
+name: THREADDY
+category: computers
+criticality: low
+match:
+  ha_device:
+    - 4ef5183c94e268cb0c61979a44b27aff
+    - 52a92b699a53f4adb4bfbfd155c01903
+    - dc84dc4ac5b682910f01f946810709f0
+  mac:
+    - 00:11:6b:81:b9:c1

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Shelly · Shelly Pro 3EM · shelly
+name: Wärmepumpe Steuergeräte
+category: energy
+match:
+  ha_device:
+    - 087f6c08ede4e04d00242c04916cac75
+    - 0ba37937d047fd5a0c331290e08e33af
+    - 53200ada180295e771e20d4e82b407c5
+    - 8fc3d3aa533efb52b87fb10d2deb2835
+  mac:
+    - 00:70:07:50:3f:d0

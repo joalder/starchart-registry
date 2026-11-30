@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: AdGuard Home (DNS)
+category: platform
+criticality: high
+match:
+  ha_integration:
+    - adguard
+relations:
+  - type: runs_on
+    target: home-assistant-yellow
+notes: HA add-on. If HA is down, DNS for the LAN is down -> keep a fallback resolver on the UDM.

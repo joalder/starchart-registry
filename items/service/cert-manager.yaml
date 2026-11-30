@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: cert-manager
+category: service
+criticality: medium
+match:
+  k8s:
+    namespace: cert-manager
+    app: cert-manager

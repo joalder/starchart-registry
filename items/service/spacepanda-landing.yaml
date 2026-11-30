@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: spacepanda.ch Landing Page
+category: service
+criticality: low
+match:
+  k8s:
+    namespace: spacepandalanding
+    app: spacepandalanding
+links:
+  ui: https://spacepanda.ch
+checks:
+  - type: http
+    url: https://spacepanda.ch
+    cert_expiry_days: 14

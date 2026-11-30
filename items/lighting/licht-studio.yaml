@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee smart switch (no neutral) · mqtt
+name: Licht Studio
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 6695f3f5ba12928a5028113b01cea419

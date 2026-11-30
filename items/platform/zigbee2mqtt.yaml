@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: Zigbee2MQTT
+category: platform
+criticality: high
+match:
+  k8s:
+    namespace: zigbee2mqtt
+    app: zigbee2mqtt
+links:
+  ui: https://zigbee.spacepanda.ch
+checks:
+  - type: http
+    url: https://zigbee.spacepanda.ch
+    cert_expiry_days: 14
+relations:
+  - type: depends_on
+    target: mosquitto

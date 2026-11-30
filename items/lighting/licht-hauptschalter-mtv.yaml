@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee smart switch · mqtt
+name: Licht Hauptschalter MTV
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 6e259f0b25df3a07301d65c31c17a85e

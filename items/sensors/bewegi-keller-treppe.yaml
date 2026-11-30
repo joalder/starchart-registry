@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee PIR sensor · mqtt
+name: Bewegi Keller Treppe
+category: sensors
+match:
+  ha_device:
+    - ea7138a38ba3e6139a6d5d0733a0ab59

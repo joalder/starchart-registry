@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee smart switch (no neutral) · mqtt
+name: Licht Küche
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - a18dbea38dada745a23ac76c4796c719

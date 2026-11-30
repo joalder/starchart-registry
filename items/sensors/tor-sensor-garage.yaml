@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Third Reality · Garage door tilt sensor · mqtt
+name: Tor Sensor Garage
+category: sensors
+match:
+  ha_device:
+    - 85ad9c93fae8ef9d529240b0c98ab410

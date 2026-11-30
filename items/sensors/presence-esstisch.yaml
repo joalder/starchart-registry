@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Aqara · Presence sensor FP300 · mqtt
+name: Presence Esstisch
+category: sensors
+match:
+  ha_device:
+    - 48a2fef14d9586b0c713d93c906de4b9

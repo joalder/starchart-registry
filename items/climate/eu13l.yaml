@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Lambda · V1.0.8-3K · lambda_heat_pumps
+name: EU13L
+category: climate
+criticality: high
+match:
+  ha_device:
+    - 1cf0c7720b7b8a7e58718d5613d6edcd
+    - 723366db644f03471578b32c8a4f66c7
+    - c8a6aaa291bd4b2858ec72d3f5f920e8
+    - c9bd771fa274f278a589d4094c0b5419
+    - d347e1dd48813c095067a845deb60a11
+    - df5a5228f5a6de5818b3098412dc5b02
+    - e1a90f3f0f948fe8c0cc26615aa79f8a
+  mac:
+    - 00:50:f4:46:3b:08

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Aqara · Presence sensor FP300 · mqtt
+name: Presence Gaming
+category: sensors
+match:
+  ha_device:
+    - 246a8b89ef9cc95249c1ce99ec7693b4

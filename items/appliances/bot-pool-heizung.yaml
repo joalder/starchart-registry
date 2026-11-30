@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: switchbot · WoHand · switchbot
+name: Bot Pool Heizung
+category: appliances
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 8e86567d41b18bb7de9467e36c868d40
+  mac:
+    - e7:76:02:86:3b:41

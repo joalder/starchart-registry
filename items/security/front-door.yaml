@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Reolink · D340W · reolink
+name: Front door
+category: security
+criticality: high
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 4640e106fd9b37c2d45bc8556dc2faf1
+    - fdf70424ede3890c47fe5e55391e5a9e
+  mac:
+    - c4:8b:66:0e:c6:8a

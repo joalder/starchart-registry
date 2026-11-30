@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Ubiquiti Networks · U7UKU · unifi
+name: UK Ultra (Garten)
+category: network
+criticality: medium
+match:
+  ha_device:
+    - ccabfa71d394056e70813ea986f89340
+  mac:
+    - 9c:05:d6:79:4e:e8

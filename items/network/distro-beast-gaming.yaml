@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Ubiquiti Networks · USWED76 · unifi
+name: Distro Beast (Gaming)
+category: network
+criticality: high
+match:
+  ha_device:
+    - 3c76b7ff512e53c3a429e8c3db046fcc
+  mac:
+    - 1c:0b:8b:08:af:ff

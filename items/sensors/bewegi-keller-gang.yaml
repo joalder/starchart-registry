@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee PIR sensor · mqtt
+name: Bewegi Keller Gang
+category: sensors
+match:
+  ha_device:
+    - 4a9d6620a9a0aafe34d8db06f97cd511

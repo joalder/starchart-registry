@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: LEDWORKS · TWC400STV · twinkly
+name: Krokodiu
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 49f123e50adabe6a1a1cff7da23ea511
+  mac:
+    - 24:4c:ab:d9:cc:21

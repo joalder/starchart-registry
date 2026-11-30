@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Ubiquiti Networks · UAPL6 · unifi
+name: U6+ (Studio)
+category: network
+criticality: medium
+match:
+  ha_device:
+    - 11ceae63356741fa0d837b3c23bb8a1c
+  mac:
+    - d8:b3:70:e9:4f:f8

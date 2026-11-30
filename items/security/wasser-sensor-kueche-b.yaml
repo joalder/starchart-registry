@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Third Reality · Water sensor · mqtt
+name: Wasser Sensor Küche (B)
+category: security
+criticality: high
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 7b0c5528d69ed7b41676269cee63121b

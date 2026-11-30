@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: SONOFF · Zigbee PIR sensor · mqtt
+name: Bewegi Garage
+category: sensors
+match:
+  ha_device:
+    - a95b99bfafb7a32d9013ef908baca45b

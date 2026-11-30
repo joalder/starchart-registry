@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Aqara · Temperature and humidity sensor T1 · mqtt
+name: Temp & Feucht Bad Mitte
+category: sensors
+match:
+  ha_device:
+    - 84c670ec4a7735bad057de9668af9212

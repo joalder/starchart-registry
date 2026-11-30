@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Tuya · Soil sensor · mqtt
+name: Erdsensor Cumulus
+category: garden
+match:
+  ha_device:
+    - dc567391b8fe5b11c4ca6b71e1b66f10

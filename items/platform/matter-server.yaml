@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+name: Matter Server
+category: platform
+match:
+  ha_integration:
+    - matter
+relations:
+  - type: runs_on
+    target: home-assistant-yellow

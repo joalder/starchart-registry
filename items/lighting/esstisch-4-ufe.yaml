@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue color spot · hue
+name: Esstisch 4 Ufe
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 3d1e04a411d3bbf46f0d219151f93f9f

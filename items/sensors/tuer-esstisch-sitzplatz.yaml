@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Aqara · Door and window sensor T1 · mqtt
+name: Tür Esstisch Sitzplatz
+category: sensors
+match:
+  ha_device:
+    - f086421e25e01f9aec21310621d8de5d

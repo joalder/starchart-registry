@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue Fugato color spot · hue
+name: Spot Stäge Obe 1
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - d5f18888c3ba6df3f6ea43e4b26355a4

@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue Essential spot · hue
+name: Schlafzimmer Spot Une
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 14a703b7485f78204dd1ea665e511b64

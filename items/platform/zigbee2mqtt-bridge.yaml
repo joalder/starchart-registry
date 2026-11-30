@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Zigbee2MQTT · Bridge · mqtt
+name: Zigbee2MQTT Bridge
+category: platform
+criticality: high
+match:
+  ha_device:
+    - 77fcd1a65896370ffb402bf4de0fe19b

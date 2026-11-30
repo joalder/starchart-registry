@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Google · Pixel 10 Pro · mobile_app
+name: 10 Isa-Pixel
+category: mobile
+criticality: low
+match:
+  ha_device:
+    - a516fda830e4bab5abc85ef45d8b8b64

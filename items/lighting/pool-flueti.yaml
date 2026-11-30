@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Signify Netherlands B.V. · Hue Discover outdoor wall · hue
+name: Pool Flueti
+category: lighting
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 35692bd7b21f616513870e40b67b4663

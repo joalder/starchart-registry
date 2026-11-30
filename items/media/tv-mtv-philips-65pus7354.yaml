@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/item.schema.json
+# seed: Philips · 65PUS7354/12 · philips_js
+name: TV MTV (Philips 65PUS7354)
+category: media
+visible_to:
+  - jonas
+  - isa
+match:
+  ha_device:
+    - 2931cd5e493eabb34aac0e0ac79b2bf0
+    - 5ed8c2e9b8112d3104313524f3cdc4fb
+    - 61da07ae7edc4e89771dd94a353cc87e
+    - aa43c0827968b9409c1c1f55c44a369d
+    - ea9c89730b9f82742e5526c7d478f12c
+  mac:
+    - f8:4f:ad:c6:4d:1e
