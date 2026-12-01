@@ -5,7 +5,4 @@ criticality: low
 match:
   ha_integration:
     - music_assistant
-links:
-  ui: https://music.spacepanda.ch
-notes: HA add-on; the k8s side (`homelab/home-assistant/templates/music-assistant.yaml`) is only an ingress. Barely
-  used - candidate for decommissioning (add-on, ingress, HA integration and its ~28 player devices).
+notes: HA add-on with its HA integration; both stay. The music.spacepanda.ch ingress was removed (homelab #16).
