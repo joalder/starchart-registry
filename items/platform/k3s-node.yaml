@@ -4,8 +4,14 @@ category: platform
 area: gaming
 criticality: high
 match:
+  ha_device:
+    - 328a531bc3573ccf2739c236419bb8c5
   mac:
     - 48:21:0b:6e:d5:6e
   hostname: nuedeli
 notes: Single-node k3s cluster, provisioned via `homelab/nodes/k3s.ansible.yaml`. Hosts all ArgoCD apps, the Zigbee
   coordinator dongle and Mosquitto.
+checks:
+  - type: tcp
+    host: 192.168.1.200
+    port: 6443

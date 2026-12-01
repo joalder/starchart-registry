@@ -2,6 +2,7 @@
 # seed: WiZ · SHTWC · wiz
 name: Esstisch 2
 category: lighting
+status: retired
 visible_to:
   - jonas
   - isa

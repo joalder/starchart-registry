@@ -10,7 +10,7 @@ match:
     - mqtt
 checks:
   - type: tcp
-    host: 192.168.1.200
+    host: mosquitto.home-assistant.svc.cluster.local
     port: 1883
 relations:
   - type: runs_on
