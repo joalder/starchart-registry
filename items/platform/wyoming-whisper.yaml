@@ -2,5 +2,14 @@
 name: Whisper (STT)
 category: platform
 criticality: low
-notes: 'Possibly available twice: HA add-on and k8s app `wyoming-faster-whisper`. Check which one the Assist pipeline
-  uses.'
+match:
+  k8s:
+    namespace: wyoming-faster-whisper
+    app: wyoming-faster-whisper
+  ha_integration:
+    - wyoming
+checks:
+  - type: tcp
+    host: 192.168.1.200
+    port: 10300
+notes: Runs in k3s (app `wyoming-faster-whisper`), exposed via servicelb on 192.168.1.200:10300; replaces the former HA add-on.
